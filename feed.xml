@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>自分用ポッドキャスト</title>
+  <link>https://shankouyuye0416-dotcom.github.io/pod-feed-2503/</link>
+  <language>ja</language>
+  <description>公開資料をもとにした個人用の対話番組（自分用）</description>
+  <itunes:author>自分用ポッドキャスト</itunes:author>
+  <itunes:image href="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/cover.jpg"/>
+  <itunes:category text="Education"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <lastBuildDate>Tue, 01 Dec 2026 22:40:41 +0900</lastBuildDate>
+  <item>
+   <title>1万人に1万個のAI、でも会社は賢くならない（モリック「組織のAIギャップ」を読む）</title>
+   <description>出典:
+・Ethan Mollick &quot;The Organizational AI Gap — Single-player AIs in a multiplayer world&quot;, One Useful Thing（2026-11-30公開） https://www.oneusefulthing.org/p/the-organizational-ai-gap
+・Qadri et al., &quot;Working with Agentic &#x27;Teammates&#x27;…&quot;, arXiv:2609.29901（2026-09-24） https://arxiv.org/abs/2609.29901
+・Wu et al., &quot;Measuring AI Agents as Teammates with Collaborative Intelligence&quot;, arXiv:2611.02633（2026-11-02） https://arxiv.org/abs/2611.02633
+・Song &amp; Wei, &quot;More Skills, Worse Agents? Skill Shadowing…&quot;, arXiv:2605.24050</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-01_org_ai_gap.mp3" length="7497591" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-01_org_ai_gap</guid>
+   <pubDate>Tue, 01 Dec 2026 11:38:00 +0900</pubDate>
+   <itunes:duration>624</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>学習する組織をコンパクトに（2026-11-27）</title>
+   <description>出典:
+・Peter M. Senge &quot;The Leader&#x27;s New Work: Building Learning Organizations&quot;, MIT Sloan Management Review, Fall 1990 https://sloanreview.mit.edu/article/the-leaders-new-work-building-learning-organizations/
+・Wikipedia &quot;The Fifth Discipline&quot; https://en.wikipedia.org/wiki/The_Fifth_Discipline （infed.org, Smith 2001 を出典とする）
+・国立国会図書館サーチ https://ndlsearch.ndl.go.jp/books/R100000002-I000011213079 ／紀伊國屋書店（ISBN 9784198603090、9784862761019）／ダイヤモンド社記事
+・定義「人々が本当に望む結果を生み出す能力を継続的に広げていく組織」（&quot;organizations where people continually expand their capacity to create the results they truly desire&quot;）
+・ビール・ゲーム（『The Fifth Discipline』第3章）の解説：readingraphics.com、isixsigma.com 等
+・Garvin, Edmondson &amp; Gino &quot;Is Yours a Learning Organization?&quot; Harvard Business Review 86(3):109–116 (March 2008)。要旨：ALNAP、USAID Learning Lab、HBS教員ページ</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-27_gakushu_soshiki.mp3" length="5461143" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-27_gakushu_soshiki</guid>
+   <pubDate>Fri, 27 Nov 2026 12:42:00 +0900</pubDate>
+   <itunes:duration>454</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>AIに頼ると腕は落ちるのか――デスキリングと「伸びる使い方」（2026-11-27）</title>
+   <description>出典:
+・Budzyń ほか &quot;Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study&quot;, Lancet Gastroenterol Hepatol 10(10):896–903 (2025) https://www.thelancet.com/journals/langas/article/PIIS2468-1253(25)00133-5/abstract
+・Bainbridge &quot;Ironies of Automation&quot;, Automatica 19(6):775–779 (1983)
+・Anthropic &quot;How AI assistance impacts the formation of coding skills&quot;（2026-01-29、Shen &amp; Tamkin、論文 arXiv:2601.20245） https://www.anthropic.com/research/AI-assistance-coding-skills
+・Lee ほか &quot;The Impact of Generative AI on Critical Thinking…&quot;, CHI &#x27;25 Article 1121 https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/
+・Kosmyna ほか &quot;Your Brain on ChatGPT&quot;（arXiv:2506.08872、v2 2025-12-31） https://arxiv.org/abs/2506.08872
+・Brynjolfsson, Li, Raymond &quot;Generative AI at Work&quot;, NBER w31161（QJE 140(2):889–942, 2025） https://www.nber.org/papers/w31161</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-27_ai_deskilling.mp3" length="6241335" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-27_ai_deskilling</guid>
+   <pubDate>Fri, 27 Nov 2026 12:20:00 +0900</pubDate>
+   <itunes:duration>519</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>AIは30か月でどこまで来たか（モリック「30 Months on the Exponential (in Charts)」を読む）</title>
+   <description>出典:
+・Ethan Mollick「30 Months on the Exponential (in Charts)」One Useful Thing、2026-10-21 https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-10_30months_charts.mp3" length="7915767" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-10_30months_charts</guid>
+   <pubDate>Tue, 10 Nov 2026 09:26:00 +0900</pubDate>
+   <itunes:duration>659</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>管理職はいらなくなるのか（モリック「The Dot and the Swarm」を読む）</title>
+   <description>出典:
+・Ethan Mollick &quot;The Dot and the Swarm: Benefitting from the Bitter Lesson&quot;, One Useful Thing, 2026-10-01 https://www.oneusefulthing.org/p/the-dot-and-the-swarm</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-10_dot_and_swarm.mp3" length="7455831" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-10_dot_and_swarm</guid>
+   <pubDate>Tue, 10 Nov 2026 09:24:00 +0900</pubDate>
+   <itunes:duration>620</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>AIが自分で作ったお役所（モリック「Fable 5.2とギザギザのAGI」を読む）</title>
+   <description>出典:
+・Ethan Mollick &quot;Fable 5.2 and Jagged AGI&quot;, One Useful Thing（2026-11-10ごろ公開） https://www.oneusefulthing.org/p/fable-52-and-jagged-agi</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-10_jagged_agi.mp3" length="6863703" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-10_jagged_agi</guid>
+   <pubDate>Tue, 10 Nov 2026 09:22:00 +0900</pubDate>
+   <itunes:duration>571</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>超知能で人類はどう滅ぶと言われているのか（落合陽一さんのnoteを読む）</title>
+   <description>出典:
+・落合陽一「超知能で人類はどういう手順で滅ぶと言われているのか，を並べてから，違和感を覚えなくなっていくだろう，と書いた自分の本を読み直す」note、2026-11-08 公開 https://note.com/ochyai/n/n7a1dbd68c8fa
+・METR、大手AI企業内のAI研究開発加速の調査（2026-11-05公表、[S1]による）
+・Kulveit, J. ほか &quot;Gradual Disempowerment&quot;（2025年初め、[S1]による）
+・Grace, K. ほか AI研究者2,778人調査（2023年実施、[S1]による）／ヒントン発言（ガーディアン報道、2024年12月BBCラジオ、[S1]による）／Carlsmith報告（[S1]による）</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-09_ochiai_choutinou.mp3" length="7390743" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-09_ochiai_choutinou</guid>
+   <pubDate>Mon, 09 Nov 2026 20:00:00 +0900</pubDate>
+   <itunes:duration>615</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ズルズルいく性格の直し方（先延ばしの心理学）</title>
+   <description>出典:
+・Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. *Psychological Bulletin*, 133(1), 65–94. doi:10.1037/0033-2909.133.1.65（著者リポジトリ prism.ucalgary.ca/handle/1880/47914）
+・Sirois, F. &amp; Pychyl, T. (2013). Procrastination and the Priority of Short-Term Mood Regulation: Consequences for Future Self. *Social and Personality Psychology Compass*, 7(2), 115–127. doi:10.1111/spc3.12011
+・Wohl, M., Pychyl, T. &amp; Bennett, S. (2010). I forgive myself, now I can study. *Personality and Individual Differences*, 48(7), 803–808. doi:10.1016/j.paid.2010.01.029
+・Gollwitzer, P. &amp; Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. *Advances in Experimental Social Psychology*, 38, 69–119. doi:10.1016/S0065-2601(06)38002-1
+・Sheeran, P., Listrom, O. &amp; Gollwitzer, P. (2024). The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests. *European Review of Social Psychology*. doi:10.1080/10463283.2024.2334563
+・Ariely, D. &amp; Wertenbroch, K. (2002). Procrastination, deadlines, and performance: Self-control by precommitment. *Psychological Science*, 13(3), 219–224. ／ 2025年の追試（NYU所属研究者の公開PDF、wp.nyu.edu 上の Ariely_Replication）
+・Milkman, K., Minson, J. &amp; Volpp, K. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. *Management Science*, 60(2), 283–299. doi:10.1287/mnsc.2013.1784
+・Lally, P. et al. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology*, 40(6), 998–1009. doi:10.1002/ejsp.674（UCL Discovery eprint 11494）</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-06_sakienobashi.mp3" length="5176599" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-06_sakienobashi</guid>
+   <pubDate>Fri, 06 Nov 2026 17:07:00 +0900</pubDate>
+   <itunes:duration>430</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>トストネット1・2・3の違い</title>
+   <description>出典:
+・JPX「取引の種類｜ToSTNeT取引」 https://www.jpx.co.jp/equities/trading/tostnet/01.html （2020/08/17更新）
+・JPX「取引の概要｜ToSTNeT取引」 https://www.jpx.co.jp/equities/trading/tostnet/02.html （2024/11/04更新）
+・東証「東証市場を利用した自己株式取得に関するQA集」（2008年1月10日、2025年8月1日改訂） https://www.jpx.co.jp/equities/trading/own-company-shares/tvdivq0000006haj-att/ja.pdf
+・JPX「自己株式取得」 https://www.jpx.co.jp/equities/trading/own-company-shares/index.html ／ 別添「事前公表型の自己株式取得の実施日程例」SampleSchedules_jp.pdf
+・JPX「概要｜ToSTNeT取引」 https://www.jpx.co.jp/equities/trading/tostnet/index.html
+・金融商品取引法27条の2第1項（e-Gov 法令検索、2026-11-05閲覧の現行版） https://laws.e-gov.go.jp/law/323AC0000000025</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-05_tostnet.mp3" length="6531063" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-05_tostnet</guid>
+   <pubDate>Thu, 05 Nov 2026 18:52:00 +0900</pubDate>
+   <itunes:duration>543</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>AI時代の自己研鑽――「便利すぎる先生」とどう学ぶか（2026-11-04）</title>
+   <description>出典:
+・裕也さん投稿の論考「AI時代の自己研鑽と知的探究」（2026-11-04、スレッド本文）
+・OECD &quot;Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education&quot;（2026年1月） https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html
+・Bastani ほか &quot;Generative AI without guardrails can harm learning: Evidence from high school mathematics&quot;, PNAS 122 (2025) e2422633122 ／ Wharton紹介記事 https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education
+・Tullis ほか &quot;Using Generative AI to Support Retrieval Practice&quot;, Proceedings of the Cognitive Science Society vol.48 (2026) https://escholarship.org/uc/item/4043m5w0
+・Frontiers in Psychology (2026) &quot;Testing the testing effect on Prolific&quot; https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1727423/full
+・UNESCO &quot;AI competency framework for students&quot;（2024、ISBN 978-92-3-100709-5）
+・World Economic Forum &quot;Future of Jobs Report 2025&quot;（2025-01） https://www.weforum.org/publications/the-future-of-jobs-report-2025/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-04_ai_jikokenzan.mp3" length="5930295" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-04_ai_jikokenzan</guid>
+   <pubDate>Wed, 04 Nov 2026 16:38:00 +0900</pubDate>
+   <itunes:duration>493</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>グッドデザイン賞</title>
+   <description>出典:
+・日本デザイン振興会「2026年度グッドデザイン賞 受賞結果を発表」2026-10-15 https://digitalpr.jp/r/145956 ／ https://www.jidp.or.jp/ja/2026/10/16/261015gdanews.pdf
+・共同通信「ヤマハのドラム用音響機器が大賞」 https://www.kyodo.co.jp/news/2026-10-16_4042382/ ／ MONOist https://monoist.itmedia.co.jp/mn/articles/2610/16/news038.html ／ AdverTimes https://www.advertimes.com/20261016/article560804/ ／ ヤマハ リリース https://www.at-s.com/feed/article/pr_times/2077123.html
+・webtan「グッドデザイン賞」解説 https://webtan.impress.co.jp/u/2015/10/15/21289 ／ 経済産業省資料 https://www.meti.go.jp/press/2022/01/20230118002/20230118002-a.pdf
+・trafst.jp 資料 https://www.trafst.jp/wp-content/uploads/2023/10/C-4-5.pdf
+・g-mark.org「歴史とこれから」「理念とGマーク」 https://www.g-mark.org/learn/gda/history https://www.g-mark.org/learn/gda/overview ／ コトバンク・Weblio
+・wantedly 紹介記事 https://www.wantedly.com/companies/company_7005547/post_articles/409036 ／ AdverTimes 2012 https://www.advertimes.com/?p=62047
+・2025年度受賞結果（日立発表等）https://rd.hitachi.co.jp/ ／ 祝賀会リリース https://digitalpr.jp/r/121886
+・観光経済新聞「各賞決まる 26年度グッドデザイン賞」 https://www.kankokeizai.com/2610271900kks/
+・2023〜2025年度の受賞結果発表（digitalpr.jp r/97031、r/120172、経産省 https://www.meti.go.jp/press/2023/12/20231208004/20231208004.html ）
+・日本デザイン振興会「2024年度応募受付」関連 https://digitalpr.jp/r/85892
+・美術手帖ほか https://bijutsutecho.com/magazine/news/headline/31590 ／ JDN https://www.japandesign.ne.jp/news/2026/03/87285/
+・東洋経済・JDN・経産省 https://toyokeizai.net/articles/-/736508
+・美術手帖・ギズモード等 https://www.gizmodo.jp/article/good-design-award-2025/
+・AdverTimes「『経営者とクリエイターに共通言語を』中川淳氏が審査委員長に」 https://www.advertimes.com/20260313/article537057/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-04_good_design.mp3" length="6395703" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-04_good_design</guid>
+   <pubDate>Wed, 04 Nov 2026 14:38:00 +0900</pubDate>
+   <itunes:duration>532</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ちいかわは、なぜ世界でヒットしたのか</title>
+   <description>出典:
+・週刊女性PRIME https://www.jprime.jp/articles/-/44210 ／ デイリー https://www.daily.co.jp/gossip/2026/10/13/0020922320.shtml
+・デイリー https://www.daily.co.jp/gossip/2026/07/28/0020640970.shtml ／ 熊日 https://kumanichi.com/articles/2028052 ／ 電ファミ https://news.denfaminicogamer.jp/news/2608173b
+・nippon.com「誕生から4年で国民的キャラ 今や『世界のちいかわ』に」 https://www.nippon.com/ja/in-depth/d01122/ ほか
+・ファミ通 https://www.famitsu.com/news/202202/01249400.html
+・AdverTimes https://www.advertimes.com/?p=547533 ／ KAI-YOU https://kai-you.net/article/95705 ／ DIME https://dime.jp/genre/1434863/ ／ ABEMA TIMES https://times.abema.tv/articles/-/10242724
+・ファミ通（前掲）／ PHILE WEB https://www.phileweb.com/sp/news/hobby/202202/01/5140.html
+・AppBank https://www.appbank.net/2023/01/23/chiikawa/2383005.php ／ アシスト（解説記事） https://lifestyle.assist-all.co.jp/?p=42782 ／ livedoor https://news.livedoor.com/article/detail/31927665/
+・Tokyo Weekender https://tokyoweekender.com/entertainment/anime-and-manga/chiikawa-dark-themes-explained ／ BC学生サイト https://sites.google.com/bc.edu/emilycchiikawa/chiikawa-and-economic-apocalypse
+・東洋経済オンライン https://toyokeizai.net/articles/-/747406 ／ 36Kr Japan https://36kr.jp/282437/ ／ PRESIDENT Online https://president.jp/articles/-/99058
+・nippon.com 英語版 https://www.nippon.com/en/in-depth/d01122/
+・サイバーエージェント https://www.cyberagent.co.jp/news/detail/id=31589 ／ gamebiz https://gamebiz.jp/news/401851 ／ オリコン https://www.oricon.co.jp/news/2451103/full/
+・AdverTimes「『不安から生まれた』ちいかわ なぜ世界に刺さるのか」2026-10-08 https://www.advertimes.com/20261008/article559986/ ／ hashout https://hashout.jp/anime/9762/ ／ animeanime https://animeanime.jp/article/2026/09/02/102600.html
+・Sixth Tone「For Stressed Young Chinese, Chiikawa Toys Are Digital Ibuprofen」2024-05-16 https://www.sixthtone.com/news/1015165 ／ IIAS blog https://blog.iias.asia/node/231
+・Global Times 2024年6月 https://globaltimes.cn/page/202406/1314009.shtml
+・AdverTimes（S12前掲）の紹介
+・Malay Mail 2026-08-21 https://www.malaymail.com/amp/news/showbiz/2026/08/21/chiikawa-movie-is-dystopia-story-wrapped-in-a-deceptively-adorable-package-video/232109
+・アシスト（販売系解説）https://lifestyle.assist-all.co.jp/?p=31757 ほか</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-04_chiikawa.mp3" length="5468919" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-04_chiikawa</guid>
+   <pubDate>Wed, 04 Nov 2026 14:37:00 +0900</pubDate>
+   <itunes:duration>455</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>リフキン『限界費用ゼロ社会』を10年後に答え合わせする（2026-11-04）</title>
+   <description>出典:
+・NHK出版 書籍ページ『限界費用ゼロ社会 〈モノのインターネット〉と共有型経済の台頭』ジェレミー・リフキン著、柴田裕之訳（2015-10-29、536頁、定価2,640円、ISBN 978-4-14-081687-5）
+・IRENA &quot;Renewable Power Generation Costs in 2023&quot;（2024-09） https://www.irena.org/Publications/2024/Sep/Renewable-Power-Generation-Costs-in-2023 ／ pv-tech 等の報道
+・講演エージェンシー等のリフキン紹介（speaking.com ほか）、STA報道
+・ドイツ環境庁（UBA）指標 &quot;Share of renewables in gross electricity consumption&quot; https://www.umweltbundesamt.de/node/106900
+・資源エネルギー庁「日本のエネルギー2025」 https://www.enecho.meti.go.jp/about/pamphlet/energy2025/08.html
+・アゴラ書評「IoTというバズワード『限界費用ゼロ社会』」 https://agora-web.jp/?p=15904
+・資源エネルギー庁 系統WG資料（九州電力送配電、2023年8月再算定） https://www.meti.go.jp/shingikai/enecho/shoene_shinene/shin_energy/keito_wg/
+・Class Central &quot;By The Numbers: MOOCs in 2021&quot;（2021-12） https://www.classcentral.com/report/mooc-stats-2021/
+・情報通信総合研究所・シェアリングエコノミー協会 市場調査（2025-01） https://sharing-economy.jp/
+・観光庁「住宅宿泊事業法に基づく届出及び登録の状況一覧」（令和8年5月15日時点） https://www.mlit.go.jp/kankocho/minpaku/business/host/content/002004079.pdf
+・国土交通省・各運輸局資料（日本版ライドシェア） https://www.mlit.go.jp/jidosha/content/002013837.pdf ほか
+・Stanford Social Innovation Review 書評 https://ssir.org/book_reviews/entry/no_value
+・ITIF 書評（2014-06） https://itif.org/publications/2014/06/11/book-review-jeremy-rifkin&#x27;s-flawed-vision-techno-utopia/
+・Rouchy, Mises誌（2021） https://doaj.org/article/d5d5f9add0c744eeab06f94965baedb0 ほかブログ</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-04_genkai_hiyou_zero.mp3" length="5560503" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-04_genkai_hiyou_zero</guid>
+   <pubDate>Wed, 04 Nov 2026 14:36:00 +0900</pubDate>
+   <itunes:duration>462</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>現代人の孤独とその解消</title>
+   <description>出典:
+・内閣府「人々のつながりに関する基礎調査（令和6年）調査報告書」令和7年4月 https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r6/pdf/tyosakekka_gaiyo.pdf
+・内閣府「孤独・孤立の実態把握に関する全国調査（令和6年）調査結果のポイント」 https://www.cao.go.jp/kodoku_koritsu/torikumi/zenkokuchousa/r6/pdf/tyosakekka_point.pdf
+・内閣府 第5回有識者会議資料2「最近の孤独・孤立対策の取組について」令和8年1月16日 https://www.cao.go.jp/kodoku_koritsu/torikumi/yushikisha_arikata/dai5/pdf/siryou2.pdf ／ 福祉新聞「『孤独感ある』4割」 https://fukushishimbun.com/jinzai/40430
+・米国公衆衛生局長官勧告（2023年5月）に関する報道（AP系 abc17news ほか） https://abc17news.com/news/ap-national-news/2023/05/02/loneliness-poses-risks-as-deadly-as-smoking-surgeon-general/
+・WHO ニュースリリース 2025-06-30 https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death ／ WHO Commission on Social Connection https://www.who.int/groups/commission-on-social-connection
+・Down To Earth「Loneliness global health crisis, 1 in 6 affected」 https://www.downtoearth.org.in/health/loneliness-global-health-crisis-1-in-6-affected-in-last-decade-who
+・Holt-Lunstad, Smith &amp; Layton (2010) PLoS Medicine &quot;Social Relationships and Mortality Risk&quot; https://doaj.org/article/c9833ba608474b048444b92ae7ee48ad
+・Holt-Lunstad et al. (2015) Perspectives on Psychological Science 10:227-237 https://scholarsarchive.byu.edu/facpub/7516
+・Cacioppo の孤独の進化理論（UChicago Magazine &quot;The nature of loneliness&quot; https://magazine.uchicago.edu/1012/features/the-nature-of-loneliness.shtml ほか）
+・Age UK / Red Cross / Wikipedia &quot;Jo Cox Commission on Loneliness&quot; https://en.wikipedia.org/wiki/Jo_Cox_Commission_on_Loneliness ／ https://www.ageuk.org.uk/discover/2018/government-loneliness-strategy/
+・孤独・孤立対策推進法（令和5年法律第45号）日本法令外国語訳DB https://www.japaneselawtranslation.go.jp/ja/laws/view/4567 ／ 衆議院 https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/21120230607045.htm
+・郡山市・埼玉県資料（重点計画の経緯） https://www.city.koriyama.lg.jp/uploaded/attachment/63763.pdf
+・社会構想デザイン機構「孤独・孤立対策 1年の振り返り」 https://isvd.or.jp/columns/isolation-policy-1year-review
+・内閣府 有識者会議 構成員資料（第3〜6回） https://www.cao.go.jp/kodoku_koritsu/torikumi/yushikisha_arikata/dai6/pdf/kouseiin_siryou2.pdf ほか
+・Masi, Chen, Hawkley &amp; Cacioppo (2011) Personality and Social Psychology Review &quot;A Meta-Analysis of Interventions to Reduce Loneliness&quot; https://pmc.ncbi.nlm.nih.gov/articles/PMC4391342/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-11-04_kodoku.mp3" length="6442071" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-11-04_kodoku</guid>
+   <pubDate>Wed, 04 Nov 2026 13:05:00 +0900</pubDate>
+   <itunes:duration>536</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>マッチングアプリで男性がとるべき戦略</title>
+   <description></description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-10_matching_app_men.mp3" length="5469783" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-10_matching_app_men</guid>
+   <pubDate>Thu, 29 Oct 2026 21:08:00 +0900</pubDate>
+   <itunes:duration>455</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>松尾研AXEL第4回「AI活用の基礎体験（ハンズオン編②）」</title>
+   <description></description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-10_axel_04.mp3" length="6914103" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-10_axel_04</guid>
+   <pubDate>Wed, 28 Oct 2026 18:47:00 +0900</pubDate>
+   <itunes:duration>575</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>作家・朝井リョウ</title>
+   <description>出典:
+・早稲田大学「第148回芥川賞・直木賞を校友が受賞」 https://www.waseda.jp/top/news/6408
+・imidas 時事用語（朝井リョウ） https://imidas.jp/hotkeyperson/detail/P-00-101-13-02-H050.html
+・マイナビニュース https://news.mynavi.jp/article/20151209-careerperson/ ／ ciatr https://ciatr.jp/topics/234989
+・ライフハッカー https://www.lifehacker.jp/article/151224fuminners/
+・文春オンライン https://bunshun.jp/articles/-/232 ほか
+・新潮社『何者』書籍ページ https://www.shinchosha.co.jp/book/126931/
+・ファッションプレス https://www.fashion-press.net/news/23446 ／ 就活会議PDF
+・紀伊國屋書店『死にがいを求めて生きているの』 https://www.kinokuniya.co.jp/f/dsg-01-9784122072671
+・新潮社『正欲』 https://www.shinchosha.co.jp/book/333063/ ／ 特設 https://www.shinchosha.co.jp/seiyoku/
+・ファッションプレス（映画『正欲』） https://www.fashion-press.net/movies/24413
+・リアルサウンド 2021年5月（聞き手・速水健朗） https://realsound.jp/book/2021/05/post-781383.html
+・PR TIMES（小学館）https://koubo.jp/press-release/prtimes/c13640_r3031 ／ 現代ビジネス対談 https://gendai.media/articles/-/169771
+・オリコン https://www.oricon.co.jp/news/2471021/full/ ／ ダ・ヴィンチWeb https://ddnavi.com/article/1339136/a/
+・さきがけ（共同）https://www.sakigake.jp/news/article/20260409CO0065/ ／ 公募ガイド https://koubo.jp/article/70327
+・Billboard JAPAN https://billboard-japan.com/special/detail/5172
+・リアルサウンド 柳澤田実対談 https://realsound.jp/book/2025/11/post-2228377.html ／ ダ・ヴィンチWeb 刊行記念インタビュー https://ddnavi.com/article/1294843/a/
+・文藝春秋『時をかけるゆとり』 https://books.bunshun.jp/ud/book/num/9784167902537 ／ https://books.bunshun.jp/articles/-/10302
+・版元ドットコム『発注いただきました！』 https://www.hanmoto.com/bd/isbn/9784087716993
+・紀伊國屋書店（集英社文庫『桐島』）https://www.kinokuniya.co.jp/f/dsg-01-9784087468175 ／ 映画.com https://eiga.com/movie/57626</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-10_asai_ryo.mp3" length="6258615" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-10_asai_ryo</guid>
+   <pubDate>Tue, 27 Oct 2026 10:07:00 +0900</pubDate>
+   <itunes:duration>521</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>落合陽一『マタギドライヴ』の概要</title>
+   <description>出典:
+・版元ドットコム https://www.hanmoto.com/bd/isbn/9784911149041 ／丸善ジュンク堂 https://www.maruzenjunkudo.co.jp/products/9784911149041
+・国立国会図書館サーチ https://ndlsearch.ndl.go.jp/en/books/R100000137-I9784911149041 ／Google Books
+・青山ブックセンター https://aoyamabc.jp/products/matagi
+・NewsPicks「マタギドライヴでつながる世界と人間」2026-10-06 https://newspicks.com/news/17642953/
+・PLANETS「落合陽一さんの新連載『マタギドライヴ』開始！」 https://note.com/wakusei2nd/n/ndab97df6c00f
+・宇野常寛「文化系のための『マタギドライヴ』の読み方（#1 用語解説）」 https://note.com/wakusei2nduno/n/n4b4b4758601f
+・落合陽一 公式副読サイト https://yoichiochiai.com/matagi/
+・PIVOT「徹底解説：マタギドライヴ」2026-09-20 https://pivotmedia.co.jp/movie/14959/article
+・at-ai.jp 書評 https://www.at-ai.jp/2024/04/20261004/
+・posfie まとめ https://posfie.com/@chinkao/p/PnOUkhR
+・落合陽一 note「デジタルネイチャーからマタギドライブへ移行する方針と時系列的展望」 https://note.com/ochyai/n/nd71a0ba82a58 ほか
+・落合陽一 note「ホモ・コンヴィヴィウムの計算機自然論…」 https://note.com/ochyai/n/n72df0cbdc6ab ほか
+・楽天大学ラボ「デジタルネイチャーで人はどう生きるか―マタギドライヴ×阿仁マタギの森」 https://university.rakuten.co.jp/contents/lb0010/
+・PLANETSメルマガ連載（序章・終章ほか） https://ch.nicovideo.jp/wakusei2nd/blomaga/tag/マタギドライヴ
+・書店掲載の目次（hanmoto等）、落合陽一 note「デジタルネイチャーの十年」 https://note.com/ochyai/n/n8157a439a58d
+・宇野常寛「落合陽一、マタギの里へ」（『マタギドライヴ』の旅 #1ほか） https://note.com/wakusei2nduno/n/n11eeb17c81a0
+・宇野常寛「『つくる』から『授かる』へ」（#8） https://note.com/wakusei2nduno/n/n969084b96879
+・書評ブログ（「未完結、もしくは多面的、多層的」） ※検索抜粋のみ、URL特定できず
+・「マタギドライヴへの道」2026-10-17 https://kaz-ataka.hatenablog.com/entry/2026/10/17/173432
+・YouTube「次世代の生き方『マタギドライヴ』を宇野常寛と語る」 https://www.youtube.com/watch?v=bwf0K5FO-ig</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-10_matagi_drive.mp3" length="8374263" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-10_matagi_drive</guid>
+   <pubDate>Mon, 26 Oct 2026 09:20:00 +0900</pubDate>
+   <itunes:duration>697</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>AIを巡る制度アップデート2026（西村あさひニューズレターを読む）</title>
+   <description></description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-10_ai_seido_update.mp3" length="10550103" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-10_ai_seido_update</guid>
+   <pubDate>Mon, 26 Oct 2026 00:10:00 +0900</pubDate>
+   <itunes:duration>878</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>AI副業はYouTubeでどう紹介されているか（改訂版）</title>
+   <description>出典:
+・国民生活センター「ビジネス講座のトラブルにご注意」2026-09-16 https://www.kokusen.go.jp/news/data/n-20260916_3.html （報道：INTERNET Watch https://internet.watch.impress.co.jp/docs/news/2142039.html ほか）
+・同上
+・消費者庁「打消し表示に関する実態調査報告書」（2017年7月）ほか
+・消費者庁 ステマ告示（2023-10-01施行）
+・特定商取引法（電話勧誘販売・通信販売）
+・各種解説記事（room8等、初版 sources_v1.md 参照）</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-10_ai_fukugyo.mp3" length="8043639" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-10_ai_fukugyo</guid>
+   <pubDate>Sun, 25 Oct 2026 14:24:00 +0900</pubDate>
+   <itunes:duration>669</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>2026年の日本の新規上場（IPO）</title>
+   <description>出典:
+・デロイト トーマツ「2026年上期IPO市場の動向」 https://www.deloitte.com/jp/ja/services/audit-assurance/perspectives/ipo-trends2026.html
+・EY「日本の新規上場動向 － 2026年1月～6月」 https://www.ey.com/ja_jp/technical/ipo/ipo-insights/2026/ipo-insights-2026-08-domestic-topics
+・日本経済新聞「東証スタンダードのIPO倍増 1〜9月13社、小粒上場の受け皿に」 https://www.nikkei.com/article/DGXZQOUC242OR0U6A920C2000000/
+・産経新聞「東証制度改革で安易な上場減少 1〜9月のプライムIPOはゼロ」（Yahoo!ニュース転載） https://news.yahoo.co.jp/articles/94dbbbbb39ac2bc6b48206cb0588ebb9270d3d72
+・ブルームバーグ「沈むIPO初値、年初から公開価格割れ止まらず」2026-03-25 https://www.bloomberg.com/jp/news/articles/2026-03-25/TCFYQFT9NJLT00
+・日本経済新聞「IPO、26年の連敗止まる 8社目で初値が公開価格超え」 https://www.nikkei.com/article/DGXZQOUB064MT0W6A400C2000000/
+・ITmedia NEWS「GO初値、公開価格21％上回る2910円 今年最大の国内IPOに」 https://www.itmedia.co.jp/news/articles/2606/16/news083.html （ほか みんかぶ等）
+・日本経済新聞「自動運転のティアフォーが上場 初値1009円で公開価格7%下回る」 https://www.nikkei.com/article/DGXZQOUC041LF0U6A700C2000000/
+・JPX「上場維持基準の詳細（グロース市場）」 https://www.jpx.co.jp/equities/listing/continue/details/04.html
+・船井総合研究所「2026年上半期のIPO事情」 https://www.funaisoken.co.jp/press/29096</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-10_ipo.mp3" length="8201175" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-10_ipo</guid>
+   <pubDate>Sun, 25 Oct 2026 12:49:00 +0900</pubDate>
+   <itunes:duration>682</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
