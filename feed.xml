@@ -10,7 +10,17 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
-  <lastBuildDate>Tue, 01 Dec 2026 22:40:41 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 15:22:56 +0900</lastBuildDate>
+  <item>
+   <title>AIを作る会社が、なぜ自分から「規制してくれ」と言うのか — マイクロソフト「AI safety can&#x27;t wait」を読む</title>
+   <description>出典:
+・Brad Smith（Microsoft President &amp; Vice Chair）&quot;AI safety can&#x27;t wait — We need bold action now to protect the public&quot;, The Official Microsoft Blog（2026-12-08） https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-09_ai_safety_cant_wait.mp3" length="5452791" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-09_ai_safety_cant_wait</guid>
+   <pubDate>Wed, 09 Dec 2026 15:22:00 +0900</pubDate>
+   <itunes:duration>453</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>1万人に1万個のAI、でも会社は賢くならない（モリック「組織のAIギャップ」を読む）</title>
    <description>出典:
