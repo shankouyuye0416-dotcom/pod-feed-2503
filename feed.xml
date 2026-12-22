@@ -10,7 +10,7 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
-  <lastBuildDate>Tue, 22 Dec 2026 09:32:36 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:33:05 +0900</lastBuildDate>
   <item>
    <title>寝ている間にAIが仕事の半分を終えたら、人間には何が残るのか — モリック「Machines I Built in My Sleep」を読む</title>
    <description>出典:
@@ -19,16 +19,6 @@
    <guid isPermaLink="false">2026-12-22_machines_in_my_sleep</guid>
    <pubDate>Tue, 22 Dec 2026 09:31:00 +0900</pubDate>
    <itunes:duration>473</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-  </item>
-  <item>
-   <title>AIで病気を治したい人は、なぜ自分のAIに「速度制限」をかけたいのか — アモデイ氏60 Minutesロングインタビューを聞く</title>
-   <description>出典:
-・60 Minutes &quot;Extended Interview: Anthropic CEO Dario Amodei&quot;（YouTube、2026-12-13公開、1時間21分） https://www.youtube.com/watch?v=drOg1MMECHI</description>
-   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-16_amodei_speed_limit.mp3" length="5624151" type="audio/mpeg"/>
-   <guid isPermaLink="false">2026-12-16_amodei_speed_limit</guid>
-   <pubDate>Thu, 17 Dec 2026 08:53:00 +0900</pubDate>
-   <itunes:duration>468</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
