@@ -10,7 +10,16 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
-  <lastBuildDate>Sat, 02 Jan 2027 19:40:49 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 19:51:35 +0900</lastBuildDate>
+  <item>
+   <title>リーマン予想が解けたのに、なぜRSA暗号は壊れないのか ― RSAとP対NP問題</title>
+   <description></description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2027-01-02_rsa_p_vs_np.mp3" length="8146413" type="audio/mpeg"/>
+   <guid isPermaLink="false">2027-01-02_rsa_p_vs_np</guid>
+   <pubDate>Sat, 02 Jan 2027 19:50:00 +0900</pubDate>
+   <itunes:duration>678</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>「∞」は、何でできているのか ― 『資本主義のトリセツ』を読む 第8回・最終回（終章・おわりに）</title>
    <description></description>
