@@ -10,7 +10,7 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
-  <lastBuildDate>Sat, 02 Jan 2027 19:51:35 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 20:13:16 +0900</lastBuildDate>
   <item>
    <title>リーマン予想が解けたのに、なぜRSA暗号は壊れないのか ― RSAとP対NP問題</title>
    <description></description>
@@ -84,6 +84,98 @@
    <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
+   <title>強い国が少しより、弱い集団がたくさんのほうが、なぜ平和なのか — ベーシックインカムを実現する方法 第14回（最終回）</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第7章 ベーシックインカムが実現したあとの社会 https://basicincom.com/ch7/
+・同 第8章 要約とあとがき https://basicincom.com/ch8/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi14_jitsugen_shita_ato.mp3" length="5760045" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi14_jitsugen_shita_ato</guid>
+   <pubDate>Sat, 02 Jan 2027 19:14:00 +0900</pubDate>
+   <itunes:duration>479</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>「ベーシックインカムだけで暮らせる社会」は、なぜ目指さないのか — ベーシックインカムを実現する方法 第13回</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第6章 積極財政と資本主義 https://basicincom.com/ch6/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi13_sekkyoku_zaisei.mp3" length="6099885" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi13_sekkyoku_zaisei</guid>
+   <pubDate>Sat, 02 Jan 2027 19:13:00 +0900</pubDate>
+   <itunes:duration>508</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>競う相手のいない専門家は、どうすれば変わるのか — ベーシックインカムを実現する方法 第12回</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第5章（5.19〜5.25、第5章のまとめ） https://basicincom.com/ch5/
+・同 第3章 3.11 https://basicincom.com/ch3/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi12_senmonka_to_kyoudoutai.mp3" length="5629293" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi12_senmonka_to_kyoudoutai</guid>
+   <pubDate>Sat, 02 Jan 2027 19:12:00 +0900</pubDate>
+   <itunes:duration>469</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>10人で10人の子どもを見ると、なぜ楽になるのか — ベーシックインカムを実現する方法 第11回</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第5章（5.7〜5.18） https://basicincom.com/ch5/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi11_seisan_kyoudoutai.mp3" length="6402861" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi11_seisan_kyoudoutai</guid>
+   <pubDate>Sat, 02 Jan 2027 19:11:00 +0900</pubDate>
+   <itunes:duration>533</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>昔より技術は進んだのに、なぜ家が買いにくいのか — ベーシックインカムを実現する方法 第10回</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第5章 貨幣を否定する生産共同体（5.1〜5.6） https://basicincom.com/ch5/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi10_mochiie_to_kanri_cost.mp3" length="5080941" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi10_mochiie_to_kanri_cost</guid>
+   <pubDate>Sat, 02 Jan 2027 19:10:00 +0900</pubDate>
+   <itunes:duration>423</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>ベーシックインカムは、なぜナショナリズムの仲間なのか — ベーシックインカムを実現する方法 第9回</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第4章 ベーシックインカムを可能にする考え方 https://basicincom.com/ch4/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi09_hankyousou.mp3" length="6015501" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi09_hankyousou</guid>
+   <pubDate>Sat, 02 Jan 2027 19:09:00 +0900</pubDate>
+   <itunes:duration>501</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>理解が進むほど、なぜ福祉は弱くなるのか — ベーシックインカムを実現する方法 第8回</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第3章（3.13〜3.17、第3章のまとめ） https://basicincom.com/ch3/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi08_rikai_to_fukushi.mp3" length="6019821" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi08_rikai_to_fukushi</guid>
+   <pubDate>Sat, 02 Jan 2027 19:08:00 +0900</pubDate>
+   <itunes:duration>501</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>砂場の砂粒を数える研究は、なぜ止められないのか — ベーシックインカムを実現する方法 第7回</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第3章（3.8〜3.12） https://basicincom.com/ch3/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi07_sunatsubu_to_hoshi.mp3" length="5632749" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi07_sunatsubu_to_hoshi</guid>
+   <pubDate>Sat, 02 Jan 2027 19:07:00 +0900</pubDate>
+   <itunes:duration>469</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>弱さを競う競争は、なぜ終わらないのか — ベーシックインカムを実現する方法 第6回</title>
+   <description>出典:
+・「ベーシックインカムを実現する方法」第3章 政治的に正しくなるほど福祉が弱くなる（3.1〜3.7） https://basicincom.com/ch3/</description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi06_minus_no_kyousou.mp3" length="5901453" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi06_minus_no_kyousou</guid>
+   <pubDate>Sat, 02 Jan 2027 19:06:00 +0900</pubDate>
+   <itunes:duration>491</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>「金持ち父さん」は本当にいたのか — 『金持ち父さん 貧乏父さん』後編</title>
    <description>出典:
 ・筑摩書房『改訂版 金持ち父さん 貧乏父さん』商品ページ https://www.chikumashobo.co.jp/product/9784480864246/
@@ -142,50 +234,50 @@
    <title>テストは、天才を「作る」のか「見つける」だけなのか — ベーシックインカムを実現する方法 第5回</title>
    <description>出典:
 ・「ベーシックインカムを実現する方法」第2章（2.8〜2.12、第2章のまとめ） https://basicincom.com/ch2/</description>
-   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi05_kyousou_wa_kashika.mp3" length="8345943" type="audio/mpeg"/>
-   <guid isPermaLink="false">2026-12-31_bi05_kyousou_wa_kashika</guid>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi05_kyousou_wa_kashika_v2.mp3" length="6139053" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi05_kyousou_wa_kashika_v2</guid>
    <pubDate>Thu, 31 Dec 2026 17:48:00 +0900</pubDate>
-   <itunes:duration>521</itunes:duration>
+   <itunes:duration>511</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
    <title>GDPは、なぜ「ブレーキを踏んだ回数」なのか — ベーシックインカムを実現する方法 第3回</title>
    <description>出典:
 ・「ベーシックインカムを実現する方法」第1章（1.7〜1.12、第1章のまとめ） https://basicincom.com/ch1/</description>
-   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi03_gdp_to_brake.mp3" length="8454615" type="audio/mpeg"/>
-   <guid isPermaLink="false">2026-12-31_bi03_gdp_to_brake</guid>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi03_gdp_to_brake_v2.mp3" length="6464781" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi03_gdp_to_brake_v2</guid>
    <pubDate>Thu, 31 Dec 2026 17:47:00 +0900</pubDate>
-   <itunes:duration>528</itunes:duration>
+   <itunes:duration>538</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
    <title>人類は「バカだったから」強かった？ — ベーシックインカムを実現する方法 第4回</title>
    <description>出典:
 ・「ベーシックインカムを実現する方法」第2章 豊かさと正しさが相反する理由（2.1〜2.7） https://basicincom.com/ch2/</description>
-   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi04_baka_dakara_tsuyoi.mp3" length="7537623" type="audio/mpeg"/>
-   <guid isPermaLink="false">2026-12-31_bi04_baka_dakara_tsuyoi</guid>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi04_baka_dakara_tsuyoi_v2.mp3" length="5437485" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi04_baka_dakara_tsuyoi_v2</guid>
    <pubDate>Thu, 31 Dec 2026 17:47:00 +0900</pubDate>
-   <itunes:duration>470</itunes:duration>
+   <itunes:duration>453</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
    <title>社会に必要な仕事ほど、なぜ報われないのか — ベーシックインカムを実現する方法 第2回</title>
    <description>出典:
 ・「ベーシックインカムを実現する方法」第1章 なぜ社会に必要な仕事ほど評価されないのか（1.1〜1.6） https://basicincom.com/ch1/</description>
-   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi02_hitsuyou_na_shigoto.mp3" length="7795671" type="audio/mpeg"/>
-   <guid isPermaLink="false">2026-12-31_bi02_hitsuyou_na_shigoto</guid>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi02_hitsuyou_na_shigoto_v2.mp3" length="5577453" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi02_hitsuyou_na_shigoto_v2</guid>
    <pubDate>Thu, 31 Dec 2026 17:46:00 +0900</pubDate>
-   <itunes:duration>486</itunes:duration>
+   <itunes:duration>464</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
    <title>全員に同じ額を配るのは「不平等」なのに、なぜ必要なのか — ベーシックインカムを実現する方法 第1回</title>
    <description>出典:
 ・「ベーシックインカムを実現する方法」第0章 イントロダクション（2023-06-30公開） https://basicincom.com/ch0/</description>
-   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi01_seisan_no_houhou.mp3" length="8524503" type="audio/mpeg"/>
-   <guid isPermaLink="false">2026-12-31_bi01_seisan_no_houhou</guid>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2026-12-31_bi01_seisan_no_houhou_v2.mp3" length="6327693" type="audio/mpeg"/>
+   <guid isPermaLink="false">2026-12-31_bi01_seisan_no_houhou_v2</guid>
    <pubDate>Thu, 31 Dec 2026 17:45:00 +0900</pubDate>
-   <itunes:duration>532</itunes:duration>
+   <itunes:duration>527</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
