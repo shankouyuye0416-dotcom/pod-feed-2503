@@ -10,7 +10,25 @@
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
-  <lastBuildDate>Sat, 02 Jan 2027 19:32:24 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 19:40:49 +0900</lastBuildDate>
+  <item>
+   <title>「∞」は、何でできているのか ― 『資本主義のトリセツ』を読む 第8回・最終回（終章・おわりに）</title>
+   <description></description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2027-01-02_torisetsu08_kotaeawase.mp3" length="4811085" type="audio/mpeg"/>
+   <guid isPermaLink="false">2027-01-02_torisetsu08_kotaeawase</guid>
+   <pubDate>Sat, 02 Jan 2027 19:41:00 +0900</pubDate>
+   <itunes:duration>400</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>一人一票は、なぜ一ドル一票に負けていくのか ― 『資本主義のトリセツ』を読む 第7回（第3章 第4〜5節）</title>
+   <description></description>
+   <enclosure url="https://shankouyuye0416-dotcom.github.io/pod-feed-2503/ep/2027-01-02_torisetsu07_hitori_ippyou.mp3" length="5798061" type="audio/mpeg"/>
+   <guid isPermaLink="false">2027-01-02_torisetsu07_hitori_ippyou</guid>
+   <pubDate>Sat, 02 Jan 2027 19:40:00 +0900</pubDate>
+   <itunes:duration>483</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
    <title>ロケットの会社に、なぜ283兆円の値がつくのか ― 『資本主義のトリセツ』を読む 第6回（第3章 第1〜3節）</title>
    <description></description>
